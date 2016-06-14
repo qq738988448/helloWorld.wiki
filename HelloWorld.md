@@ -1,1 +1,1 @@
-Spring + hibernate 项目
+Spring + hibernate 小程序

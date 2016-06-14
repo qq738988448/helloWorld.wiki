@@ -1,1 +1,1 @@
-Spring + hibernate 第一个小程序
+Spring + hibernate 第一个web小程序
